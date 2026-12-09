@@ -13,7 +13,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File C:\dev\built_simul\serve.ps1
 - `index.html`을 파일로 바로 열면(file://) 동작하지 않습니다. 반드시 위 서버나 웹 호스팅으로 여세요.
 
 ## 바로 쓰기 (PC·휴대폰)
-**https://skyguslee-cloud.github.io/built_simul/**
+- GitHub Pages: **https://skyguslee-cloud.github.io/built_simul/**
+- Vercel: **https://builtsimul-47lf.vercel.app/** (`main`에 올리면 자동으로 다시 배포)
 
 휴대폰 브라우저로 열고 "홈 화면에 추가"를 하면 앱처럼 설치되고 오프라인으로도 쓸 수 있습니다.
 

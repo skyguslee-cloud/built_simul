@@ -12,9 +12,17 @@ powershell -NoProfile -ExecutionPolicy Bypass -File C:\dev\built_simul\serve.ps1
 - Three.js(3D 엔진)는 처음 열 때 인터넷(cdn.jsdelivr.net)에서 불러옵니다. 한 번 연 뒤에는 오프라인에서도 동작합니다.
 - `index.html`을 파일로 바로 열면(file://) 동작하지 않습니다. 반드시 위 서버나 웹 호스팅으로 여세요.
 
-## 휴대폰에서 쓰기
-폴더 전체를 정적 웹 호스팅(예: GitHub Pages)에 올리고 휴대폰 브라우저로 엽니다.
-"홈 화면에 추가"를 하면 앱처럼 설치되고 오프라인으로도 쓸 수 있습니다.
+## 바로 쓰기 (PC·휴대폰)
+**https://skyguslee-cloud.github.io/built_simul/**
+
+휴대폰 브라우저로 열고 "홈 화면에 추가"를 하면 앱처럼 설치되고 오프라인으로도 쓸 수 있습니다.
+
+사이트는 `gh-pages` 브랜치에서 배포됩니다. 고친 뒤에는 `main`을 올리고 `gh-pages`에도 반영하세요.
+
+```powershell
+git push origin main
+git push origin main:gh-pages
+```
 
 ## 데이터 저장과 옮기기
 - 모든 데이터는 각 기기의 브라우저 저장소(IndexedDB)에만 저장됩니다.
